@@ -1,5 +1,5 @@
 name: dart_code_metrics
-version: 5.7.6
+version: 6.0.0
 description: Software analytics tool that helps developers analyse and improve software quality.
 homepage: https://dcm.dev/
 repository: https://github.com/dart-code-checker/dart-code-metrics
@@ -31,7 +31,7 @@ dependencies:
   platform: ^3.1.0 # overridden for lowest versions compatibility
   pub_updater: ^0.4.0
   source_span: ^1.8.0
-  uuid: ^3.0.7
+  uuid: ^4.4.1
   xml: '>=5.3.0 <7.0.0'
   yaml: ^3.1.0
 
